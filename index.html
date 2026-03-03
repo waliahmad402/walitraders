@@ -1,0 +1,574 @@
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WALI TRADERS - Trusted Hardware & Repair Since 1975</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Base & Neutral Scale */
+            --background: 0 0% 100%;
+            --foreground: 222 47% 11%;
+            --card: 0 0% 100%;
+            --card-foreground: 222 47% 11%;
+            --popover: 0 0% 100%;
+            --popover-foreground: 222 47% 11%;
+            --primary: 222 47% 11%;
+            --primary-foreground: 210 40% 98%;
+            --secondary: 210 40% 96%;
+            --secondary-foreground: 222 47% 11%;
+            --muted: 210 40% 96%;
+            --muted-foreground: 215 16% 47%;
+            --accent: 110 90% 45%;
+            --accent-foreground: 0 0% 0%;
+            --destructive: 0 84% 60%;
+            --destructive-foreground: 210 40% 98%;
+            --border: 214 32% 91%;
+            --input: 214 32% 91%;
+            --ring: 222 47% 11%;
+
+            /* Radius System */
+            --radius-sm: 0.25rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+
+            /* Shadow System - Soft Elevation */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.03);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.04), 0 2px 4px -2px rgb(0 0 0 / 0.04);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.06), 0 8px 10px -6px rgb(0 0 0 / 0.06);
+            --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.08);
+
+            /* Typography */
+            --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+        }
+
+        @theme inline {
+            --color-background: hsl(var(--background));
+            --color-foreground: hsl(var(--foreground));
+            --color-card: hsl(var(--card));
+            --color-card-foreground: hsl(var(--card-foreground));
+            --color-popover: hsl(var(--popover));
+            --color-popover-foreground: hsl(var(--popover-foreground));
+            --color-primary: hsl(var(--primary));
+            --color-primary-foreground: hsl(var(--primary-foreground));
+            --color-secondary: hsl(var(--secondary));
+            --color-secondary-foreground: hsl(var(--secondary-foreground));
+            --color-muted: hsl(var(--muted));
+            --color-muted-foreground: hsl(var(--muted-foreground));
+            --color-accent: hsl(var(--accent));
+            --color-accent-foreground: hsl(var(--accent-foreground));
+            --color-destructive: hsl(var(--destructive));
+            --color-destructive-foreground: hsl(var(--destructive-foreground));
+            --color-border: hsl(var(--border));
+            --color-input: hsl(var(--input));
+            --color-ring: hsl(var(--ring));
+            --radius-sm: var(--radius-sm);
+            --radius-md: var(--radius-md);
+            --radius-lg: var(--radius-lg);
+            --radius-xl: var(--radius-xl);
+            --shadow-sm: var(--shadow-sm);
+            --shadow-md: var(--shadow-md);
+            --shadow-lg: var(--shadow-lg);
+            --shadow-xl: var(--shadow-xl);
+            --shadow-2xl: var(--shadow-2xl);
+            --font-sans: var(--font-sans);
+            --font-mono: var(--font-mono);
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f9fafb;
+            color: #111827;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Oswald', sans-serif;
+        }
+        /* Custom scrollbar for modern feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f9fafb;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #9ca3af;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #39FF14;
+        }
+        
+        /* Neon Glow Custom Utilities */
+        .neon-glow-btn {
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.4);
+            transition: all 0.3s ease;
+        }
+        .neon-glow-btn:hover {
+            box-shadow: 0 0 25px rgba(57, 255, 20, 0.7);
+        }
+        .neon-glow-card {
+            transition: all 0.3s ease;
+            border: 1px solid #e5e7eb;
+        }
+        .neon-glow-card:hover {
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.15);
+            border-color: #39FF14;
+        }
+        .neon-text-glow {
+            text-shadow: 0 0 10px rgba(57, 255, 20, 0.3);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#39FF14] selection:text-black">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 bg-white/90 backdrop-blur-md border-b border-black/5">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="#" class="text-2xl font-['Oswald'] tracking-tighter uppercase font-semibold text-black flex items-center">
+                WALI<span class="text-[#39FF14] ml-1.5 neon-text-glow">TRADERS</span>
+            </a>
+            
+            <div class="hidden lg:flex space-x-8 items-center text-sm font-medium tracking-wide text-neutral-600">
+                <a href="#home" class="hover:text-[#39FF14] transition-colors">HOME</a>
+                <a href="#about" class="hover:text-[#39FF14] transition-colors">ABOUT US</a>
+                <a href="#services" class="hover:text-[#39FF14] transition-colors">SERVICES & REPAIRS</a>
+                <a href="#products" class="hover:text-[#39FF14] transition-colors">PRODUCTS</a>
+                <a href="#contact" class="bg-[#39FF14] text-black px-6 py-2.5 rounded-[30px] font-semibold hover:bg-black hover:text-[#39FF14] transition-colors neon-glow-btn">
+                    CONTACT US
+                </a>
+            </div>
+
+            <button class="lg:hidden text-black">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="md:pt-48 md:pb-32 overflow-hidden pt-32 pr-6 pb-20 pl-6 relative" id="home">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <div class="z-10 order-2 lg:order-1">
+                <div class="inline-flex items-center space-x-2 border border-[#39FF14]/30 bg-[#39FF14]/10 px-4 py-1.5 rounded-[30px] mb-6">
+                    <span class="w-2 h-2 rounded-full bg-[#39FF14] animate-pulse"></span>
+                    <span class="uppercase text-xs font-semibold text-black tracking-wide">EST 1975 | Molvi Sahab Tala Chabhi Wale</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-medium uppercase tracking-tight leading-[1] mb-6 text-black">
+                    Complete <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#39FF14] to-green-700 neon-text-glow">Hardware & Repair</span>
+                </h1>
+                <p class="text-neutral-600 text-base md:text-lg font-light leading-relaxed max-w-lg mb-10">
+                    Serving the local community for over 50 years with trusted lock & key services, gas stove repair, cooker repair, mixcy machine repair, and daily hardware essentials.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="flex items-center justify-center gap-2 bg-[#39FF14] text-black px-8 py-4 rounded-[30px] font-semibold hover:bg-black hover:text-[#39FF14] transition-colors neon-glow-btn group">
+                        <span>VISIT OUR STORE</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                    <a href="tel:+918292985327" class="flex items-center justify-center gap-2 border border-neutral-300 text-black px-8 py-4 rounded-[30px] font-medium hover:border-[#39FF14] hover:text-[#39FF14] transition-colors bg-white">
+                        <span>CALL NOW</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative order-1 lg:order-2">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#f9fafb] via-transparent to-transparent z-10"></div>
+                <div class="absolute -right-10 top-10 w-64 h-64 bg-[#39FF14] blur-[100px] opacity-20 rounded-full"></div>
+                
+                <div class="relative z-0 rounded-[30px] overflow-hidden border border-neutral-200 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1542880941-1976269eb4a3?q=80&w=2070&auto=format&fit=crop" alt="Wali Traders Hardware" class="w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-white border-y border-neutral-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative rounded-[30px] overflow-hidden h-[600px] group shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1581166397057-235af2b3c6dd?q=80&w=2070&auto=format&fit=crop" alt="Hardware Expert" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <div class="absolute bottom-0 left-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <p class="text-[#39FF14] font-['Oswald'] text-2xl uppercase tracking-tight neon-text-glow">Safi Ahmad</p>
+                        <p class="text-neutral-300 text-sm uppercase tracking-widest font-semibold mt-1">Founder, WALI TRADERS</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-medium uppercase tracking-tight mb-6 text-black">
+                        50+ Years of Local  <span class="text-[#39FF14] neon-text-glow">Trust.</span>
+                    </h2>
+                    <div class="space-y-6 text-neutral-600 font-light leading-relaxed">
+                        <p>
+                            Founded by Safi Ahmad, <strong>WALI TRADERS</strong> is widely known in nearby areas as <strong>Molvi Sahab Tala Chabhi Wale</strong>. Since 1975, we have built a reputation based on honest work and practical solutions.
+                        </p>
+                        <p>
+                            We provide highly reliable lock repair, key making services, specialized gas stove and cooker repairs, alongside a wide inventory of essential household hardware products. When you come to us, you get exactly what you need to fix the problem.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6 mt-10">
+                        <div class="bg-neutral-50 border border-neutral-200 p-6 rounded-[24px]">
+                            <h3 class="text-3xl font-['Oswald'] text-[#39FF14] mb-1 neon-text-glow">1975</h3>
+                            <p class="text-xs text-neutral-500 uppercase tracking-wider font-semibold">Year Established</p>
+                        </div>
+                        <div class="bg-neutral-50 border border-neutral-200 p-6 rounded-[24px]">
+                            <h3 class="text-3xl font-['Oswald'] text-[#39FF14] mb-1 neon-text-glow">50+</h3>
+                            <p class="text-xs text-neutral-500 uppercase tracking-wider font-semibold">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 bg-[#f9fafb]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-medium uppercase tracking-tight mb-4 text-black">Our <span class="text-[#39FF14] neon-text-glow">Services</span></h2>
+                <p class="text-neutral-600 font-light max-w-2xl mx-auto">Expert repairs and essential services to keep your home running smoothly.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="group bg-white rounded-[30px] p-8 neon-glow-card relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-[#39FF14] blur-[80px] opacity-0 group-hover:opacity-15 transition-opacity"></div>
+                    <div class="mb-6 bg-[#39FF14]/10 w-14 h-14 rounded-[20px] flex items-center justify-center text-[#39FF14] border border-[#39FF14]/30">
+                        <i data-lucide="flame" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-medium uppercase tracking-tight mb-3 text-black">Gas Stove Repair</h3>
+                    <p class="text-neutral-600 font-light text-sm mb-4 leading-relaxed relative z-10">
+                        Complete burner repair, pipeline fixing, gas leak checks, and full servicing to ensure safety and efficiency.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group bg-white rounded-[30px] p-8 neon-glow-card relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-[#39FF14] blur-[80px] opacity-0 group-hover:opacity-15 transition-opacity"></div>
+                    <div class="mb-6 bg-[#39FF14]/10 w-14 h-14 rounded-[20px] flex items-center justify-center text-[#39FF14] border border-[#39FF14]/30">
+                        <i data-lucide="wrench" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-medium uppercase tracking-tight mb-3 text-black">Cooker Repair</h3>
+                    <p class="text-neutral-600 font-light text-sm mb-4 leading-relaxed relative z-10">
+                        Pressure cooker maintenance including safety valve replacements, rubber gasket swaps, and handle repairs.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-white rounded-[30px] p-8 neon-glow-card relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-[#39FF14] blur-[80px] opacity-0 group-hover:opacity-15 transition-opacity"></div>
+                    <div class="mb-6 bg-[#39FF14]/10 w-14 h-14 rounded-[20px] flex items-center justify-center text-[#39FF14] border border-[#39FF14]/30">
+                        <i data-lucide="refresh-cw" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-medium uppercase tracking-tight mb-3 text-black">Mixcy Machine Repair</h3>
+                    <p class="text-neutral-600 font-light text-sm mb-4 leading-relaxed relative z-10">
+                        Professional diagnosis, motor repair, and regular servicing of mixcy machines to extend their lifespan.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="group bg-white rounded-[30px] p-8 neon-glow-card relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-[#39FF14] blur-[80px] opacity-0 group-hover:opacity-15 transition-opacity"></div>
+                    <div class="mb-6 bg-[#39FF14]/10 w-14 h-14 rounded-[20px] flex items-center justify-center text-[#39FF14] border border-[#39FF14]/30">
+                        <i data-lucide="lock" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-medium uppercase tracking-tight mb-3 text-black">Lock & Key Services</h3>
+                    <p class="text-neutral-600 font-light text-sm mb-4 leading-relaxed relative z-10">
+                        Our specialty. Precision key making, safe lock opening, repairs, and high-quality padlock supplies.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="group bg-white rounded-[30px] p-8 neon-glow-card relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-[#39FF14] blur-[80px] opacity-0 group-hover:opacity-15 transition-opacity"></div>
+                    <div class="mb-6 bg-[#39FF14]/10 w-14 h-14 rounded-[20px] flex items-center justify-center text-[#39FF14] border border-[#39FF14]/30">
+                        <i data-lucide="zap" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-medium uppercase tracking-tight mb-3 text-black">Torch & Electrical</h3>
+                    <p class="text-neutral-600 font-light text-sm mb-4 leading-relaxed relative z-10">
+                        A wide selection of torch lights, batteries, switches, and essential small electrical goods.
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="group bg-white rounded-[30px] p-8 neon-glow-card relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-[#39FF14] blur-[80px] opacity-0 group-hover:opacity-15 transition-opacity"></div>
+                    <div class="mb-6 bg-[#39FF14]/10 w-14 h-14 rounded-[20px] flex items-center justify-center text-[#39FF14] border border-[#39FF14]/30">
+                        <i data-lucide="hammer" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-medium uppercase tracking-tight mb-3 text-black">General Hardware</h3>
+                    <p class="text-neutral-600 font-light text-sm mb-4 leading-relaxed relative z-10">
+                        Daily essential household items, hand tools, fasteners, and general hardware products you rely on.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 px-6 bg-white border-t border-neutral-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-medium uppercase tracking-tight mb-2 text-black">Products We <span class="text-[#39FF14] neon-text-glow">Sell</span></h2>
+                    <p class="text-neutral-600 font-light">High-quality hardware and daily essentials.</p>
+                </div>
+                <button class="hidden md:block border border-neutral-300 rounded-[30px] px-6 py-2 text-sm text-black hover:bg-[#39FF14] hover:text-black hover:border-[#39FF14] transition-colors font-medium shadow-sm">
+                    Visit Store to See All
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 h-auto md:h-[500px]">
+                <div class="relative rounded-[24px] overflow-hidden group col-span-1 lg:col-span-2 row-span-2 h-[300px] md:h-full bg-neutral-100">
+                    <img src="https://images.unsplash.com/photo-1528318269466-69f9491fa1ba?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Padlocks & Keys">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="bg-[#39FF14] text-black text-xs font-bold px-3 py-1 rounded-[20px] uppercase tracking-wide">Padlocks & Keys</span>
+                    </div>
+                </div>
+                <div class="relative rounded-[24px] overflow-hidden group h-[240px] bg-neutral-100">
+                    <img src="https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Hardware Tools">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="bg-[#39FF14] text-black text-xs font-bold px-3 py-1 rounded-[20px] uppercase tracking-wide">General Hardware</span>
+                    </div>
+                </div>
+                <div class="relative rounded-[24px] overflow-hidden group h-[240px] bg-neutral-100">
+                    <img src="https://images.unsplash.com/photo-1517420879524-86d64ac2f339?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Bags & Accessories">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="bg-[#39FF14] text-black text-xs font-bold px-3 py-1 rounded-[20px] uppercase tracking-wide">Bags & Accessories</span>
+                    </div>
+                </div>
+                <div class="relative rounded-[24px] overflow-hidden group col-span-1 lg:col-span-2 h-[240px] bg-neutral-100">
+                    <img src="https://images.unsplash.com/photo-1590496793907-471a25785f83?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Gas & Cooker Accessories">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="bg-[#39FF14] text-black text-xs font-bold px-3 py-1 rounded-[20px] uppercase tracking-wide">Gas & Cooker Parts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-24 px-6 bg-[#f9fafb]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-medium uppercase tracking-tight text-center mb-16 text-black">
+                Why People <span class="text-[#39FF14] neon-text-glow">Trust Us</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Point 1 -->
+                <div class="bg-white rounded-[30px] p-8 flex flex-col justify-between neon-glow-card">
+                    <div>
+                        <div class="mb-6 bg-[#39FF14]/10 w-12 h-12 rounded-full flex items-center justify-center text-[#39FF14]">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="text-xl font-medium text-black mb-3">50+ Years Experience</h4>
+                        <p class="text-neutral-600 font-light text-sm leading-relaxed mb-6">
+                            Since 1975, we have seen and fixed it all. Our long-standing presence means we deliver proven, highly experienced repair work that lasts.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 2 -->
+                <div class="bg-white border border-[#39FF14]/40 p-8 rounded-[30px] flex flex-col justify-between shadow-[0_0_20px_rgba(57,255,20,0.15)] transform md:-translate-y-4">
+                    <div>
+                        <div class="mb-6 bg-[#39FF14] w-12 h-12 rounded-full flex items-center justify-center text-black neon-glow-btn">
+                            <i data-lucide="star" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="text-xl font-medium text-black mb-3">Molvi Sahab Tala Chabhi Wale</h4>
+                        <p class="text-neutral-600 font-light text-sm leading-relaxed mb-6">
+                            We are proud of our renowned local identity. Our specialization in locks and keys has made us a trusted household name in the area.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="bg-white rounded-[30px] p-8 flex flex-col justify-between neon-glow-card">
+                    <div>
+                        <div class="mb-6 bg-[#39FF14]/10 w-12 h-12 rounded-full flex items-center justify-center text-[#39FF14]">
+                            <i data-lucide="shield-check" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="text-xl font-medium text-black mb-3">Honest Repairs & Pricing</h4>
+                        <p class="text-neutral-600 font-light text-sm leading-relaxed mb-6">
+                            We use genuine spare parts and offer transparent, affordable pricing. No upselling, just the exact fix and products your home requires.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 relative overflow-hidden bg-white">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#39FF14] opacity-10 blur-[150px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="bg-white/80 backdrop-blur-xl border border-neutral-200 shadow-xl rounded-[40px] p-8 md:p-12">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+                    
+                    <!-- Contact Information & Map -->
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-medium uppercase tracking-tight mb-4 text-black">Contact <span class="text-[#39FF14] neon-text-glow">WALI TRADERS</span></h2>
+                        <p class="text-neutral-600 font-light mb-8">Serving nearby areas with a trusted local reputation since 1975.</p>
+                        
+                        <div class="space-y-6 mb-8 text-sm">
+                            <a href="tel:+918292985327" class="flex items-center gap-4 text-black hover:text-[#39FF14] font-medium transition-colors w-max">
+                                <div class="w-12 h-12 rounded-full bg-[#39FF14]/10 flex items-center justify-center text-[#39FF14]"><i data-lucide="phone" class="w-5 h-5"></i></div>
+                                +91 8292985327
+                            </a>
+                            <a href="mailto:waliahmad402@gmail.com" class="flex items-center gap-4 text-black hover:text-[#39FF14] font-medium transition-colors w-max">
+                                <div class="w-12 h-12 rounded-full bg-[#39FF14]/10 flex items-center justify-center text-[#39FF14]"><i data-lucide="mail" class="w-5 h-5"></i></div>
+                                waliahmad402@gmail.com
+                            </a>
+                            <div class="flex items-start gap-4 text-black">
+                                <div class="w-12 h-12 rounded-full bg-[#39FF14]/10 flex items-center justify-center text-[#39FF14] flex-shrink-0"><i data-lucide="map-pin" class="w-5 h-5"></i></div>
+                                <span class="leading-relaxed font-medium mt-1">
+                                    Angnu Market<br>
+                                    Main Road, Janta Bazar<br>
+                                    Near PNB Bank<br>
+                                    Chhapra, Saran – 841224<br>
+                                    Bihar, India
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Google Map Embed -->
+                        <div class="w-full h-56 rounded-[24px] overflow-hidden border border-neutral-200 relative group neon-glow-card">
+                            <div class="absolute top-3 left-3 bg-white/95 backdrop-blur shadow-sm px-3 py-1.5 rounded-lg text-xs font-bold text-black z-10 pointer-events-none">
+                                WALI TRADERS – Main Road, Janta Bazar, Chhapra
+                            </div>
+                            <iframe 
+                                src="https://maps.google.com/maps?q=Angnu%20Market,%20Main%20Road,%20Janta%20Bazar,%20Chhapra&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-neutral-50 rounded-[30px] p-6 md:p-8 border border-neutral-100 shadow-sm">
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="space-y-2">
+                                    <label class="text-xs uppercase tracking-wider text-neutral-500 font-semibold ml-2">Name</label>
+                                    <input type="text" class="w-full bg-white border border-neutral-300 rounded-[24px] px-6 py-4 text-black placeholder-neutral-400 focus:outline-none focus:border-[#39FF14] transition-colors" placeholder="Your Name">
+                                </div>
+                                <div class="space-y-2">
+                                    <label class="text-xs uppercase tracking-wider text-neutral-500 font-semibold ml-2">Phone Number</label>
+                                    <input type="text" class="w-full bg-white border border-neutral-300 rounded-[24px] px-6 py-4 text-black placeholder-neutral-400 focus:outline-none focus:border-[#39FF14] transition-colors" placeholder="Mobile Number">
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <label class="text-xs uppercase tracking-wider text-neutral-500 font-semibold ml-2">Service Needed</label>
+                                <div class="relative">
+                                    <select class="w-full bg-white border border-neutral-300 rounded-[24px] px-6 py-4 text-black appearance-none focus:outline-none focus:border-[#39FF14] transition-colors cursor-pointer">
+                                        <option>Lock & Key Services</option>
+                                        <option>Gas Stove Repair</option>
+                                        <option>Cooker Repair</option>
+                                        <option>Mixcy Machine Repair</option>
+                                        <option>General Hardware / Products</option>
+                                        <option>Other Inquiry</option>
+                                    </select>
+                                    <div class="absolute right-6 top-1/2 -translate-y-1/2 pointer-events-none text-[#39FF14]">
+                                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="pt-4">
+                                <button type="button" class="w-full bg-[#39FF14] text-black font-semibold text-lg py-4 rounded-[30px] hover:bg-black hover:text-[#39FF14] transition-colors uppercase tracking-tight neon-glow-btn">
+                                    Visit Our Store or Call Today
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-100 border-t border-neutral-200 pt-16 pb-8 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-12">
+                <div>
+                    <a href="#" class="text-3xl font-['Oswald'] tracking-tighter uppercase font-semibold text-black flex items-center">
+                        WALI<span class="text-[#39FF14] ml-1.5 neon-text-glow">TRADERS</span>
+                    </a>
+                    <p class="text-neutral-600 text-sm mt-2 max-w-xs font-medium">EST 1975</p>
+                    <p class="text-neutral-600 text-sm mt-1 max-w-sm">Famous and Known as Molvi Sahab Tala Chabhi Wale</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12 border-b border-neutral-200 pb-12">
+                <div>
+                    <h4 class="text-black font-medium mb-4 uppercase tracking-wider text-xs">Sitemap</h4>
+                    <ul class="space-y-2 text-sm text-neutral-600 font-light">
+                        <li><a href="#home" class="hover:text-[#39FF14] transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-[#39FF14] transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-[#39FF14] transition-colors">Services</a></li>
+                        <li><a href="#products" class="hover:text-[#39FF14] transition-colors">Products</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-black font-medium mb-4 uppercase tracking-wider text-xs">Our Services</h4>
+                    <ul class="space-y-2 text-sm text-neutral-600 font-light">
+                        <li>Lock & Key Making</li>
+                        <li>Gas Stove Repair</li>
+                        <li>Cooker Repair</li>
+                        <li>Mixcy Machine Servicing</li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="text-black font-medium mb-4 uppercase tracking-wider text-xs">Contact Us</h4>
+                    <ul class="space-y-4 text-sm text-neutral-600 font-light">
+                        <li>
+                            <a href="tel:+918292985327" class="hover:text-[#39FF14] transition-colors flex items-center gap-3 w-max">
+                                <i data-lucide="phone" class="w-4 h-4 text-[#39FF14]"></i> +91 8292985327
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:waliahmad402@gmail.com" class="hover:text-[#39FF14] transition-colors flex items-center gap-3 w-max">
+                                <i data-lucide="mail" class="w-4 h-4 text-[#39FF14]"></i> waliahmad402@gmail.com
+                            </a>
+                        </li>
+                        <li class="flex items-start gap-3 leading-relaxed">
+                            <i data-lucide="map-pin" class="w-4 h-4 mt-1 flex-shrink-0 text-[#39FF14]"></i>
+                            <span>
+                                Angnu Market<br>
+                                Main Road, Janta Bazar<br>
+                                Near PNB Bank<br>
+                                Chhapra, Saran – 841224<br>
+                                Bihar, India
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center text-xs text-neutral-500 font-light">
+                <p>© 2026 WALI TRADERS. All rights reserved.</p>
+                <p>Trusted Local Hardware & Repair.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
